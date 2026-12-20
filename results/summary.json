@@ -1,0 +1,79 @@
+{
+  "academic_year": "2015-16",
+  "literacy_reference": "Census 2011 (source metadata)",
+  "file_shapes": {
+    "Districtwise": [
+      680,
+      819
+    ],
+    "Statewise_Elementary": [
+      36,
+      816
+    ],
+    "Statewise_Secondary": [
+      36,
+      630
+    ]
+  },
+  "metadata_shapes": {
+    "Districtwise": [
+      821,
+      2
+    ],
+    "Statewise_Elementary": [
+      816,
+      2
+    ],
+    "Statewise_Secondary": [
+      630,
+      2
+    ]
+  },
+  "input_sha256": {
+    "2015_16_Districtwise.csv": "ad5888ac84e87e2f90bbeef7791b1dc84b44cc8fbc0c5df5124b0bd7a2b92955",
+    "2015_16_Districtwise_Metadata.csv": "1a38678bd8327e8b0327513261ed7add406f9b19483d200dac636f6f726fb63e",
+    "2015_16_Statewise_Elementary.csv": "352c1c5f71866c61bd469080188796c9b4b038ff4b6739e6b5aa96dcc26851e6",
+    "2015_16_Statewise_Elementary_Metadata.csv": "a52b82bd89cb51bc69eb86943c5d793e1822fc8c3c0fb5c872f54a37d04205a9",
+    "2015_16_Statewise_Secondary.csv": "36ae00cfd5099f415932b942745425ee1369ca73c263448940d889b79b90b920",
+    "2015_16_Statewise_Secondary_Metadata.csv": "1a2830a678af13a21c060539597e6e55860c1b50359ccda05ae164dc8e3a33c6"
+  },
+  "district_rows": 680,
+  "eligible_core_rows": 634,
+  "excluded_incomplete_core": 46,
+  "jurisdictions": 36,
+  "missing_core": {
+    "DISTNAME": 0,
+    "STATNAME": 0,
+    "BLOCKS": 0,
+    "VILLAGES": 0,
+    "CLUSTERS": 0,
+    "TOTPOPULAT": 46,
+    "OVERALL_LI": 46
+  },
+  "mean_literacy": 73.39518927444796,
+  "median_literacy": 73.49000000000001,
+  "sample_sd": 10.098460413782467,
+  "frame_sd": 10.090493185391265,
+  "min_literacy": 37.22,
+  "max_literacy": 98.76,
+  "q1": 66.4375,
+  "q3": 80.815,
+  "iqr": 14.377499999999998,
+  "iqr_lower": 44.87125,
+  "iqr_upper": 102.38125,
+  "iqr_flags": 3,
+  "paired_gender_n": 634,
+  "mean_paired_district_gender_gap_pp": 17.060962145110413,
+  "matched_state_rows": 36,
+  "secondary_missing_literacy": 1,
+  "state_gender_gap_largest": {
+    "elementary_state_name": "RAJASTHAN",
+    "state_gender_gap_pp": 27.85000000000001
+  },
+  "state_gender_gap_smallest": {
+    "elementary_state_name": "MEGHALAYA",
+    "state_gender_gap_pp": 3.3900000000000006
+  },
+  "sampling_design": "iid draws with replacement from 634 complete-case districts; empirical frame only",
+  "seed_base": 2026
+}
